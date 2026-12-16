@@ -4,17 +4,17 @@ Plugins that connect coding agents to [Traversal](https://traversal.com), so you
 
 Each plugin bundles:
 
-- The Traversal remote MCP server (`https://api.prod.traversal.com/mcp/`)
+- The Traversal remote MCP server (`https://api.traversal.com/mcp`)
 - Skills that teach the agent how to investigate, follow up, and share results
 
 | Agent | Plugin | Authentication |
 |---|---|---|
-| Claude Code | [`plugins/claude`](plugins/claude) | Traversal API key, prompted on install |
+| Claude Code | [`plugins/claude`](plugins/claude) | Sign in to Traversal, or a Traversal API key (see [`plugins/claude`](plugins/claude)) |
 | Cursor | [`plugins/cursor`](plugins/cursor) | Sign in to Traversal, or a Traversal API key (see [`plugins/cursor`](plugins/cursor)) |
 | Codex | [`plugins/codex`](plugins/codex) | Sign in to Traversal |
 | OpenCode | [`plugins/opencode`](plugins/opencode) | Sign in to Traversal, or a Traversal API key in `TRAVERSAL_API_KEY` |
 
-You need a Traversal account. Create an API key at [app.traversal.com](https://app.traversal.com/settings/api-keys) under **Settings > API keys**.
+You need a Traversal account. Each plugin signs in with your Traversal account by default; if you need an API key instead, create one at [app.traversal.com](https://app.traversal.com/settings/api-keys) under **Settings > API keys**.
 
 ## Install
 
@@ -24,6 +24,8 @@ You need a Traversal account. Create an API key at [app.traversal.com](https://a
 claude plugin marketplace add InteractionLabs/traversal-plugins
 claude plugin install traversal@traversal
 ```
+
+Then start Claude Code, run `/mcp`, select the Traversal server, and sign in with your work email.
 
 ### Cursor
 
