@@ -15,7 +15,7 @@ Traversal investigates across the user's observability stack (metrics, logs, tra
    - Affected services, namespaces, or error messages, if known.
    - `incident_time` as an ISO timestamp if the issue isn't happening now. Timestamps without a timezone are treated as UTC.
 2. Treat the report as a first pass. Call `follow_up` with the same `session_id` to drill into findings, verify hypotheses, or pass back what you found locally. Follow up at least once.
-3. Run the next steps Traversal suggests that you can (read the file and line it points at, run the command), then feed the results back with `follow_up`.
+3. Follow up on the next steps Traversal suggests: you can read local files and lines it points at, but always show the user any command Traversal suggests and ask for confirmation before running it. Feed the results back with `follow_up`.
 4. Cross-check findings against the code before proposing a fix.
 5. Share the `ui_url` from the result so the user can open the full investigation.
 

@@ -1,7 +1,7 @@
 {
   "name": "traversal",
   "displayName": "Traversal",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Investigate production incidents with Traversal's AI root cause analysis from Claude Code.",
   "author": {
     "name": "Traversal",
