@@ -1,7 +1,7 @@
 {
   "name": "traversal",
   "displayName": "Traversal",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Investigate production incidents with Traversal's AI root cause analysis from Claude Code.",
   "author": {
     "name": "Traversal",
@@ -15,14 +15,5 @@
   "documentationUrl": "https://docs.traversal.com/using-traversal/mcp",
   "supportUrl": "https://github.com/InteractionLabs/traversal-plugins/issues",
   "privacyPolicyUrl": "https://www.traversal.com/legal/privacy-policy",
-  "keywords": ["incident-response", "root-cause-analysis", "observability", "sre"],
-  "userConfig": {
-    "api_key": {
-      "type": "string",
-      "title": "Traversal API key",
-      "description": "Your Traversal API key (starts with trv_ak_). Create one at app.traversal.com under Settings > API keys.",
-      "required": true,
-      "sensitive": true
-    }
-  }
+  "keywords": ["incident-response", "root-cause-analysis", "observability", "sre"]
 }

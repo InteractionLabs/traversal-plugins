@@ -4,15 +4,20 @@ Connects Claude Code to Traversal's remote MCP server so your agent can investig
 
 ## Setup
 
-1. Create a Traversal API key at [app.traversal.com](https://app.traversal.com/settings/api-keys) under **Settings > API keys**.
-2. Install the plugin:
+1. Install the plugin:
 
+   ```bash
+   claude plugin marketplace add InteractionLabs/traversal-plugins
+   claude plugin install traversal@traversal
    ```
-   /plugin install traversal --marketplace InteractionLabs/traversal-plugins
-   ```
-3. When you enable the plugin, Claude Code prompts for your Traversal API key and stores it in your system's secure credential store.
+
+2. Start Claude Code, run `/mcp`, select the Traversal server, and sign in with your work email. No API key is needed.
 
 Then ask your agent about a production issue, for example: "Why is checkout-service returning 500s since 14:00?"
+
+## Use an API key instead
+
+You can also connect with a Traversal API key instead of signing in. Add the server directly as described in [Set up with a key](https://docs.traversal.com/using-traversal/mcp#set-up-with-a-key). If you keep this plugin installed for its skills, disable the plugin's Traversal server under `/mcp` so you don't have two.
 
 ## Documentation
 
